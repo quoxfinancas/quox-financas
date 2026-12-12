@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-11T09:42:49.674Z",
+  "updatedAt": "2026-12-12T03:32:53.646Z",
   "sources": {
     "bcb": "2027-01-27",
-    "tesouro": "2026-12-09"
+    "tesouro": "2026-12-10"
   },
   "rates": {
     "selic": 13.75,
     "cdi": 13.65,
-    "ipca": 4.63,
+    "ipca": 4.82,
     "spSel": 0.12,
-    "ipcaReal": 7.48,
-    "pre": 14.45
+    "ipcaReal": 7.53,
+    "pre": 14.41
   },
   "ofertas": []
 }
